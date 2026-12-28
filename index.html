@@ -8,31 +8,34 @@
   <title>TwoPaws Privacy Policy / Politica de confidențialitate</title>
   <style>
     :root {
-      --bg: #f6f7fb;
-      --surface: #ffffff;
-      --surface-soft: #f2f5ff;
-      --text: #172033;
-      --muted: #667085;
-      --border: #e4e7ec;
-      --primary: #6750a4;
-      --primary-soft: #eee9fa;
-      --accent: #f2a65a;
-      --shadow: 0 18px 50px rgba(25, 33, 61, .09);
+      --bg: #eee5d6;
+      --surface: #faf7ef;
+      --surface-soft: #f2eadb;
+      --text: #3f2b22;
+      --muted: #766860;
+      --border: #ded2c1;
+      --primary: #4a3026;
+      --primary-soft: #eadfcf;
+      --accent: #c96f32;
+      --sage: #879878;
+      --shadow: 0 18px 50px rgba(74, 48, 38, .12);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      background: var(--bg);
+      background:
+        radial-gradient(circle at 20% 0%, rgba(201,111,50,.08), transparent 32rem),
+        var(--bg);
       color: var(--text);
-      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.68;
     }
     nav {
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(255,255,255,.92);
+      background: rgba(250,247,239,.94);
       backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border);
     }
@@ -48,9 +51,9 @@
     }
     .brand { display: flex; align-items: center; gap: 10px; }
     .brand-logo { height: 58px; width: auto; object-fit: contain; }
-    .language-switch { display: flex; gap: 4px; padding: 4px; border-radius: 12px; background: #eff1f6; }
-    .language-switch button { border: 0; border-radius: 9px; background: transparent; color: var(--muted); padding: 7px 12px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
-    .language-switch button.active { background: var(--surface); color: var(--primary); box-shadow: 0 2px 8px rgba(25,33,61,.12); }
+    .language-switch { display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: #e7dbca; }
+    .language-switch button { border: 0; border-radius: 999px; background: transparent; color: var(--muted); padding: 7px 12px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+    .language-switch button.active { background: var(--primary); color: #fffaf2; box-shadow: 0 2px 8px rgba(74,48,38,.18); }
     main { max-width: 980px; margin: 0 auto; padding: 28px 24px 64px; }
     section.language { display: none; }
     section.language.active { display: block; }
@@ -60,17 +63,18 @@
       padding: 44px;
       border-radius: 24px;
       color: white;
-      background: linear-gradient(135deg, #6750a4 0%, #806ab9 55%, #b59fd8 100%);
+      background: var(--primary);
       box-shadow: var(--shadow);
     }
-    .policy-header h1 { max-width: 700px; margin: 0 0 10px; font-size: clamp(34px, 6vw, 58px); letter-spacing: -.045em; line-height: 1.02; }
-    .policy-header p { margin: 0; color: rgba(255,255,255,.86); }
-    .policy-header .eyebrow { margin-bottom: 12px; color: #fff; font-size: 13px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .policy-header h1 { max-width: 700px; margin: 0 0 10px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(38px, 6vw, 62px); font-weight: 700; letter-spacing: -.035em; line-height: 1.02; }
+    .policy-header p { margin: 0; color: #eadfd1; }
+    .policy-header .eyebrow { margin-bottom: 12px; color: #eaa06c; font-family: ui-sans-serif, sans-serif; font-size: 13px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
     .header-logo { display: block; height: 150px; width: auto; max-width: 70%; margin: 0 0 20px; object-fit: contain; border-radius: 14px; }
     .policy-body { display: grid; gap: 16px; }
     .policy-body h2 {
       margin: 0 0 12px;
-      font-size: 23px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 26px;
       letter-spacing: -.025em;
       scroll-margin-top: 88px;
     }
@@ -86,12 +90,12 @@
     .policy-body > ul { padding-left: 50px; }
     .policy-body > h2 { padding: 8px 4px 0; }
     .policy-body > p em, .policy-body > em { display: block; padding: 18px 24px; border-radius: 14px; color: var(--muted); }
-    .notice { border-left: 5px solid var(--accent) !important; background: #fffaf2 !important; }
-    a { color: #4f3a91; text-underline-offset: 3px; }
+    .notice { border-left: 5px solid var(--accent) !important; background: #fff8e9 !important; }
+    a { color: #9d5029; text-underline-offset: 3px; }
     .table-wrap { overflow-x: auto; padding: 0 !important; }
     table { width: 100%; min-width: 720px; border-collapse: collapse; background: var(--surface); }
     th,td { border-bottom: 1px solid var(--border); padding: 14px 16px; text-align: left; vertical-align: top; }
-    th { background: var(--surface-soft); color: #40376a; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+    th { background: var(--surface-soft); color: var(--primary); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
     tr:last-child td { border-bottom: 0; }
     hr { display: none; }
     @media (max-width: 680px) {
@@ -105,14 +109,14 @@
       .policy-body > ul { padding-left: 42px; }
     }
     @media (prefers-color-scheme: dark) {
-      :root { --bg: #11131a; --surface: #1b1e28; --surface-soft: #242736; --text: #edf0f7; --muted: #adb4c4; --border: #343849; --primary-soft: #332b4d; --shadow: 0 18px 50px rgba(0,0,0,.28); }
+      :root { --bg: #241a16; --surface: #33241d; --surface-soft: #3d2d25; --text: #f5efe5; --muted: #cbbfb3; --border: #56453b; --primary: #55372c; --primary-soft: #49352d; --shadow: 0 18px 50px rgba(0,0,0,.32); }
       body { background: var(--bg); }
-      nav { background: rgba(27,30,40,.92); }
-      .language-switch { background: #292c38; }
-      .language-switch button.active { background: #3a3d4b; }
-      .notice { background: #30291f !important; }
-      a { color: #c7b8ef; }
-      th { color: #d8cdf4; }
+      nav { background: rgba(51,36,29,.94); }
+      .language-switch { background: #49352d; }
+      .language-switch button.active { background: #c96f32; }
+      .notice { background: #463627 !important; }
+      a { color: #e2a174; }
+      th { color: #f3dfcb; }
     }
   </style>
 </head>
