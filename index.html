@@ -17,7 +17,7 @@
       --primary: #4a3026;
       --primary-soft: #eadfcf;
       --accent: #c96f32;
-      --sage: #879878;
+      --sage: #5b8257;
       --shadow: 0 18px 50px rgba(74, 48, 38, .12);
     }
     * { box-sizing: border-box; }
@@ -25,7 +25,7 @@
     body {
       margin: 0;
       background:
-        radial-gradient(circle at 20% 0%, rgba(201,111,50,.08), transparent 32rem),
+        radial-gradient(circle at 20% 0%, rgba(201,111,50,.09), transparent 32rem),
         var(--bg);
       color: var(--text);
       font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -50,71 +50,75 @@
       gap: 16px;
     }
     .brand { display: flex; align-items: center; gap: 10px; }
-    .brand-logo { height: 58px; width: auto; object-fit: contain; }
+    .brand-logo { height: 54px; width: auto; object-fit: contain; }
     .language-switch { display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: #e7dbca; }
-    .language-switch button { border: 0; border-radius: 999px; background: transparent; color: var(--muted); padding: 7px 12px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+    .language-switch button { border: 0; border-radius: 999px; background: transparent; color: var(--muted); padding: 7px 14px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
     .language-switch button.active { background: var(--primary); color: #fffaf2; box-shadow: 0 2px 8px rgba(74,48,38,.18); }
-    main { max-width: 980px; margin: 0 auto; padding: 28px 24px 64px; }
+    main { max-width: 980px; margin: 0 auto; padding: 28px 24px 72px; }
     section.language { display: none; }
     section.language.active { display: block; }
     .policy-header {
       overflow: hidden;
       margin-bottom: 24px;
       padding: 44px;
-      border-radius: 24px;
+      border-radius: 26px;
       color: white;
-      background: var(--primary);
+      background: linear-gradient(135deg, #4a3026 0%, #633d2b 100%);
       box-shadow: var(--shadow);
     }
-    .policy-header h1 { max-width: 700px; margin: 0 0 10px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(38px, 6vw, 62px); font-weight: 700; letter-spacing: -.035em; line-height: 1.02; }
+    .policy-header h1 { max-width: 720px; margin: 0 0 10px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(36px, 6vw, 58px); font-weight: 700; letter-spacing: -.035em; line-height: 1.04; }
     .policy-header p { margin: 0; color: #eadfd1; }
-    .policy-header .eyebrow { margin-bottom: 12px; color: #eaa06c; font-family: ui-sans-serif, sans-serif; font-size: 13px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
-    .header-logo { display: block; height: 150px; width: auto; max-width: 70%; margin: 0 0 20px; object-fit: contain; border-radius: 14px; }
+    .policy-header .eyebrow { margin-bottom: 12px; color: #f2aa72; font-family: ui-sans-serif, sans-serif; font-size: 13px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .header-logo { display: block; height: 124px; width: auto; max-width: 70%; margin: 0 0 18px; object-fit: contain; border-radius: 14px; }
+    .glance-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .glance-card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 18px; }
+    .glance-card strong { display: block; color: var(--accent); font-size: 13px; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 6px; }
+    .glance-card span { font-size: 14px; color: var(--text); }
     .policy-body { display: grid; gap: 16px; }
     .policy-body h2 {
-      margin: 0 0 12px;
+      margin: 10px 0 6px;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 26px;
-      letter-spacing: -.025em;
+      font-size: 25px;
+      letter-spacing: -.02em;
       scroll-margin-top: 88px;
-    }
-    .policy-body > p, .policy-body > ul, .policy-body > table, .policy-body > .notice, .policy-body > .table-wrap, .policy-body > em {
-      background: var(--surface);
+      padding: 4px 4px 0;
     }
     .policy-body > p, .policy-body > ul, .policy-body > .notice, .policy-body > .table-wrap {
       margin: 0;
-      padding: 24px 28px;
+      padding: 22px 26px;
       border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: 18px;
+      background: var(--surface);
     }
-    .policy-body > ul { padding-left: 50px; }
-    .policy-body > h2 { padding: 8px 4px 0; }
-    .policy-body > p em, .policy-body > em { display: block; padding: 18px 24px; border-radius: 14px; color: var(--muted); }
+    .policy-body > ul { padding-left: 46px; }
+    .policy-body > ul li + li { margin-top: 6px; }
     .notice { border-left: 5px solid var(--accent) !important; background: #fff8e9 !important; }
+    .safe-box { border-left: 5px solid var(--sage) !important; background: #f2f8ef !important; }
     a { color: #9d5029; text-underline-offset: 3px; }
     .table-wrap { overflow-x: auto; padding: 0 !important; }
     table { width: 100%; min-width: 720px; border-collapse: collapse; background: var(--surface); }
-    th,td { border-bottom: 1px solid var(--border); padding: 14px 16px; text-align: left; vertical-align: top; }
-    th { background: var(--surface-soft); color: var(--primary); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+    th, td { border-bottom: 1px solid var(--border); padding: 14px 16px; text-align: left; vertical-align: top; font-size: 14px; }
+    th { background: var(--surface-soft); color: var(--primary); font-size: 12px; text-transform: uppercase; letter-spacing: .05em; }
     tr:last-child td { border-bottom: 0; }
-    hr { display: none; }
+    .footer-note { font-size: 13px; color: var(--muted); text-align: center; padding: 18px 8px; }
     @media (max-width: 680px) {
       .nav-inner { height: 62px; padding: 0 14px; }
-      .brand-logo { height: 52px; }
-      main { padding: 18px 14px 48px; }
-      .policy-header { padding: 30px 24px; border-radius: 20px; }
-      .policy-header h1 { font-size: 38px; }
-      .header-logo { height: 112px; max-width: 88%; }
-      .policy-body > p, .policy-body > ul, .policy-body > .notice, .policy-body > .table-wrap { padding: 20px; border-radius: 14px; }
-      .policy-body > ul { padding-left: 42px; }
+      .brand-logo { height: 48px; }
+      main { padding: 18px 14px 52px; }
+      .policy-header { padding: 28px 22px; border-radius: 20px; }
+      .policy-header h1 { font-size: 34px; }
+      .header-logo { height: 96px; max-width: 88%; }
+      .policy-body > p, .policy-body > ul, .policy-body > .notice, .policy-body > .table-wrap { padding: 18px; border-radius: 14px; }
+      .policy-body > ul { padding-left: 38px; }
     }
     @media (prefers-color-scheme: dark) {
-      :root { --bg: #241a16; --surface: #33241d; --surface-soft: #3d2d25; --text: #f5efe5; --muted: #cbbfb3; --border: #56453b; --primary: #55372c; --primary-soft: #49352d; --shadow: 0 18px 50px rgba(0,0,0,.32); }
+      :root { --bg: #241a16; --surface: #33241d; --surface-soft: #3d2d25; --text: #f5efe5; --muted: #cbbfb3; --border: #56453b; --primary: #55372c; --primary-soft: #49352d; --sage: #8bc37f; --shadow: 0 18px 50px rgba(0,0,0,.32); }
       body { background: var(--bg); }
       nav { background: rgba(51,36,29,.94); }
       .language-switch { background: #49352d; }
       .language-switch button.active { background: #c96f32; }
       .notice { background: #463627 !important; }
+      .safe-box { background: #263426 !important; }
       a { color: #e2a174; }
       th { color: #f3dfcb; }
     }
@@ -132,203 +136,254 @@
   </nav>
 
   <main>
+  <!-- ENGLISH -->
   <section class="language active" id="en" lang="en">
     <header class="policy-header">
-      <img class="header-logo" src="assets/twopaws-logo.png" alt="">
-      <p class="eyebrow">Legal information</p>
+      <img class="header-logo" src="assets/twopaws-logo.png" alt="TwoPaws">
+      <p class="eyebrow">Legal &amp; Privacy · v0.2.0beta7</p>
       <h1>Privacy Policy</h1>
-      <p><strong>Last updated:</strong> December 28, 2026 · <strong>Effective:</strong> December 28, 2026</p>
+      <p><strong>Last updated:</strong> December 30, 2026 · <strong>Effective:</strong> December 30, 2026 · Plain-language guide to everything TwoPaws does and protects.</p>
     </header>
-    <div class="policy-body">
 
-    <div class="notice">
-      <p><strong>Scope.</strong> This policy covers the TwoPaws iOS and Android app and does not cover a separate public TwoPaws website (none has been identified). No address beyond the controller location below has been provided. This policy is not legal advice and cannot guarantee legality or compliance in every jurisdiction. Local rules and the app's actual SDK/data flows must be reviewed before release in a new country.</p>
+    <div class="glance-grid">
+      <div class="glance-card"><strong>No Data Selling</strong><span>We never sell, rent, or broker your personal data, watchlists, or photos.</span></div>
+      <div class="glance-card"><strong>Encrypted Rooms</strong><span>Shared watchlists, memory notes, and mood logs use end-to-end room encryption before syncing.</span></div>
+      <div class="glance-card"><strong>Easy Deletion</strong><span>Delete your account anytime inside the app (verified with a 6-digit email code) or by email.</span></div>
+      <div class="glance-card"><strong>Legal Media APIs</strong><span>Posters &amp; metadata come strictly from Apple iTunes, TVMaze, AniList, and Wikipedia/Wikidata — zero scraping.</span></div>
     </div>
 
-    <h2>Quick summary</h2>
-    <ul>
-      <li><strong>Who:</strong> Gheorghes Rares, independently operating TwoPaws.</li>
-      <li><strong>Data:</strong> account data, watchlists/watch history, subscription status, app and technical data, and advertising data where ads are shown.</li>
-      <li><strong>Uses:</strong> operate the account and watchlist, provide personalized recommendations, manage subscriptions and entitlements, prevent abuse, troubleshoot, and show ads on the free tier.</li>
-      <li><strong>Control:</strong> request access, export or deletion by email. Recommendation profiling and personalized advertising can be restricted or objected to where the app or device supports those controls; otherwise send a request to the email below.</li>
-    </ul>
+    <div class="policy-body">
+      <div class="notice">
+        <p><strong>What TwoPaws is.</strong> TwoPaws is a shared watchlist and virtual pet app for iOS and Android built for couples and small friend groups (up to 4 people per room). It lets you track movies, TV shows, and anime, log moods &amp; watch-party notes, care for a shared 3D low-poly cat, customize your room, and pin updates to home-screen widgets. <strong>TwoPaws does not stream or host pirated movies, TV shows, or anime.</strong></p>
+      </div>
 
-    <h2>1. Controller and contact</h2>
-    <p><strong>Data controller:</strong> Gheorghes Rares, independent developer/operator of TwoPaws.<br>
-    <strong>Postal area:</strong> Iași, Romania, 700440.<br>
-    <strong>Email:</strong> <a href="mailto:raresh554@gmail.com">raresh554@gmail.com</a>.<br>
-    No Data Protection Officer is identified; the developer should obtain legal advice on whether appointment is required based on actual processing.</p>
+      <h2>1. Who runs TwoPaws (Data Controller)</h2>
+      <p><strong>Controller:</strong> Gheorghes Rares, independent developer of TwoPaws.<br>
+      <strong>Location:</strong> Iași, Romania, 700440 (European Union).<br>
+      <strong>Contact &amp; privacy requests:</strong> <a href="mailto:raresh554@gmail.com">raresh554@gmail.com</a><br>
+      <strong>EU Supervisory Authority:</strong> Romania's ANSPDCP — <a href="https://www.dataprotection.ro/">www.dataprotection.ro</a>.</p>
 
-    <h2>2. Data, purposes and legal bases</h2>
-    <table>
-      <thead><tr><th>Category</th><th>Examples</th><th>Purpose</th><th>Possible GDPR basis</th></tr></thead>
-      <tbody>
-        <tr><td>Account/profile</td><td>Email, username/display name, account identifier, authentication information and app settings</td><td>Create, secure and sync an account</td><td>Contract (Art. 6(1)(b))</td></tr>
-        <tr><td>Watchlist/activity</td><td>Movies, TV shows or anime, watch status, ratings, genres, notes and timestamps</td><td>Store lists, track progress and provide recommendations</td><td>Contract and, for some non-essential personalization, legitimate interests (Art. 6(1)(b), (f))</td></tr>
-        <tr><td>Subscriptions</td><td>Subscription tier, renewal status, purchase/transaction identifiers and entitlement status</td><td>Provide and maintain premium access; comply with applicable record duties</td><td>Contract and legal obligation (Art. 6(1)(b), (c))</td></tr>
-        <tr><td>Advertising</td><td>Advertising ID, IP address, device/app information and ad interactions</td><td>Display ads on the free tier</td><td>Consent for personalized ads (Art. 6(1)(a)); legitimate interests may be used only for permitted non-personalized/contextual processing</td></tr>
-        <tr><td>Technical/security</td><td>IP address, device model, OS/app version and diagnostics/crash data</td><td>Reliability, fraud/abuse prevention and troubleshooting</td><td>Legitimate interests (Art. 6(1)(f))</td></tr>
-        <tr><td>Support</td><td>Email, messages and screenshots voluntarily sent</td><td>Answer requests and troubleshoot</td><td>Contract or legitimate interests (Art. 6(1)(b), (f))</td></tr>
-      </tbody>
-    </table>
-    <p>Firebase products reported as currently known are Firebase Authentication, Cloud Firestore and Cloud Storage. Analytics, Crashlytics and Cloud Functions are not confirmed. Providers and SDKs must be reconciled with the final app builds.</p>
+      <h2>2. Everything we collect, why we use it &amp; legal bases</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Data Category</th><th>What It Includes</th><th>Why TwoPaws Uses It</th><th>Legal Basis (EU GDPR)</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>Account &amp; Sign-In</strong></td>
+              <td>Email address, display name, unique <code>@tag</code>, salted PBKDF2-HMAC-SHA256 password hash, Sign in with Apple / Google Sign-In IDs &amp; tokens, 6-digit email verification/reset codes.</td>
+              <td>Create and secure your account, let friends recognize you, recover passwords, and verify deletion requests. Passwords saved via Keychain or Google Password Manager remain strictly on your OS.</td>
+              <td>Contract — Art. 6(1)(b); Legitimate Interest (security) — Art. 6(1)(f)</td>
+            </tr>
+            <tr>
+              <td><strong>Shared Watchlists &amp; Moods</strong></td>
+              <td>Titles saved, watch status, heart ratings, memory notes, mood tags, Tonight pins, watch-party countdown dates, timestamped reactions, and room invite codes.</td>
+              <td>Sync your shared list across up to 4 members, drive mood-aware daily picks, and keep your room private (notes &amp; titles are encrypted with your room key using SHA-256 CTR + HMAC-SHA256 before cloud storage).</td>
+              <td>Contract — Art. 6(1)(b)</td>
+            </tr>
+            <tr>
+              <td><strong>Shared 3D Cat &amp; Widgets</strong></td>
+              <td>Pet name, care stats (hunger, affection, energy), XP, level (1–200), treats, daily quests, streaks, room theme, furniture placements, and home-screen widget snapshots.</td>
+              <td>Save your shared pet progress across devices, progressively unlock room expansions &amp; cosmetics, and render iOS WidgetKit / Android Glance widgets locally.</td>
+              <td>Contract — Art. 6(1)(b)</td>
+            </tr>
+            <tr>
+              <td><strong>AI Photo Watchlist Import (Optional)</strong></td>
+              <td>Camera or gallery photo you choose to scan, on-device OCR text, and a temporarily compressed JPEG (max 1024px) sent only when you press Scan.</td>
+              <td>Read handwritten or screenshot lists, remove non-title clutter using <strong>Google Gemini 2.5 Flash API</strong>, and match official titles. Photos are processed transiently and are <strong>not</strong> stored on TwoPaws servers.</td>
+              <td>Contract / User-initiated request — Art. 6(1)(b); Consent for Camera/Photos — Art. 6(1)(a)</td>
+            </tr>
+            <tr>
+              <td><strong>Subscriptions &amp; Promos</strong></td>
+              <td>Plan tier (Free, TwoPaws+ Monthly/Annual, Lifetime), expiration date, purchase verification state, and redeemed promo code IDs.</td>
+              <td>Unlock TwoPaws+ perks (shared across up to 4 room members), prevent duplicate promo abuse, and remove ads for paid accounts. Processed by Apple App Store / Google Play — TwoPaws never receives card numbers.</td>
+              <td>Contract — Art. 6(1)(b); Legal Obligation (tax/accounting) — Art. 6(1)(c)</td>
+            </tr>
+            <tr>
+              <td><strong>Advertising (Free Tier Only)</strong></td>
+              <td>Device advertising identifier (if permitted), IP-derived approximate region, app/device info, and ad impressions/clicks.</td>
+              <td>Display Google AdMob banners &amp; native cards to keep core features free. Completely disabled for TwoPaws+ and Lifetime accounts.</td>
+              <td>Consent — Art. 6(1)(a) via Google UMP CMP in EEA/UK/CH; Contextual/Non-personalized fallback</td>
+            </tr>
+            <tr>
+              <td><strong>Security &amp; Anti-Abuse</strong></td>
+              <td>Google reCAPTCHA v2 verification tokens (when enabled), rate-limit/timeout counters, blocked injection flags, and app integrity checks (debugger/repackaging flags).</td>
+              <td>Stop spam bots, brute-force password guessing, XSS/SQL injection attempts, and tampered/pirated builds.</td>
+              <td>Legitimate Interest (platform security) — Art. 6(1)(f)</td>
+            </tr>
+            <tr>
+              <td><strong>Optional Diagnostics</strong></td>
+              <td>Random anonymous install ID, screen events, crash stack traces, cold-start time, FPS/frame-jank stats, and API latency.</td>
+              <td>Fix crashes and keep the app fast on older devices (e.g., iPhone SE 2020 &amp; LG Velvet). <strong>You can switch this OFF anytime in About &amp; Account.</strong></td>
+              <td>Legitimate Interest / Opt-out — Art. 6(1)(f)</td>
+            </tr>
+            <tr>
+              <td><strong>Monthly Recap Email (Optional)</strong></td>
+              <td>Aggregated monthly room stats (titles finished, top mood, pet XP gained, streak).</td>
+              <td>Deliver your optional Monthly Wrapped email recap cleanly outside the app.</td>
+              <td>Consent / Contract — Art. 6(1)(a), (b)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-    <h2>3. Recommendation profiling</h2>
-    <p>TwoPaws may analyze added, watched and rated titles to suggest titles. This is content personalization/profiling, not automated decision-making with legal or similarly significant effects under GDPR Article 22. You may object or request deactivation of recommendation profiling by emailing <a href="mailto:raresh554@gmail.com">raresh554@gmail.com</a>. The app should provide an in-app control where feasible; until such a control exists, email is the available method. Disabling optional profiling may reduce recommendation quality.</p>
+      <h2>3. Device permissions explained simply</h2>
+      <ul>
+        <li><strong>Camera:</strong> Only when you scan a friend's invite QR code or photograph a watchlist note. Never recorded or accessed in the background.</li>
+        <li><strong>Photo Library:</strong> Only for the single watchlist photo you pick to import.</li>
+        <li><strong>Bluetooth LE (PawBump):</strong> Detects a nearby phone displaying a TwoPaws invite QR to pair in one tap. Configured with <code>neverForLocation</code> on Android — <strong>TwoPaws never accesses or tracks your GPS location.</strong></li>
+        <li><strong>Face ID / Touch ID / Biometrics:</strong> Optional on-device app lock. Biometric templates never leave Apple Secure Enclave / Android Keystore.</li>
+        <li><strong>Notifications:</strong> Optional reminders for pet care, daily quests, watch-party countdowns, and room updates. Manage anytime in Settings.</li>
+      </ul>
 
-    <h2>4. Advertising and tracking</h2>
-    <p>TwoPaws may use Google AdMob. In the EEA, UK and Switzerland, an approved consent management platform (CMP) and applicable Google consent requirements should be used before personalized ads or non-essential SDK technologies load. The developer must implement and verify the consent flow; this policy does not assert that it is already correctly implemented. Users may reject or withdraw consent and use device ad-tracking controls. Rejecting personalized ads does not remove ads if contextual ads remain. Apple and Google store privacy controls are separate.</p>
+      <h2>4. Official &amp; legitimate media data sources</h2>
+      <div class="safe-box notice">
+        <p><strong>No piracy, no unauthorized scraping.</strong> To protect users and comply with Apple App Store and Google Play rules, TwoPaws fetches posters, banners, trailers, and credits solely from legitimate public APIs:</p>
+      </div>
+      <ul>
+        <li><strong>Movies &amp; Artwork:</strong> <a href="https://performance-partners.apple.com/search-api">Apple iTunes Search &amp; Lookup API</a> (official Apple public API; artwork served via <code>is1-ssl.mzstatic.com</code>).</li>
+        <li><strong>TV Shows &amp; Credits:</strong> <a href="https://www.tvmaze.com/api">TVMaze Public API</a> (licensed under CC BY-SA 4.0).</li>
+        <li><strong>Anime:</strong> <a href="https://docs.anilist.co/">AniList Official GraphQL API</a> (strictly filtered with <code>isAdult: false</code>).</li>
+        <li><strong>Cast Portraits &amp; Filmographies:</strong> <a href="https://www.mediawiki.org/wiki/API:Main_page">Wikipedia</a> &amp; <a href="https://www.wikidata.org/">Wikidata</a> Public APIs (CC BY-SA 4.0 / CC0).</li>
+        <li><strong>Trailers:</strong> YouTube official oEmbed title verification only.</li>
+        <li><strong>External Links:</strong> IMDb and Rotten Tomatoes links are <strong>never scraped</strong>; they open only in your browser if you choose to tap them.</li>
+      </ul>
 
-    <h2>5. Sharing</h2>
-    <p>TwoPaws does not sell personal data in the ordinary meaning of that term. Data may be shared with Google/Firebase for Authentication, Firestore and Storage; Google AdMob for advertising; Apple App Store/Google Play for purchases and subscription/entitlement processing; title metadata providers used by the app; professional advisers; and authorities when required or permitted by law. Multiple title metadata providers may be used; exact providers (for example, whether TMDB or AniList is used) must be confirmed against the app's integrations.</p>
-    <p>Cloud, advertising and store providers may act as independent controllers or processors depending on the service and role. Contractual data-processing terms should be used where required. RevenueCat or Stripe are not currently identified and are not represented as providers unless enabled.</p>
+      <h2>5. Third-party services we rely on</h2>
+      <ul>
+        <li><strong>Google Firebase (Cloud Firestore &amp; Trigger Email):</strong> Cloud database sync for encrypted rooms/accounts and sending 6-digit OTP verification/reset/deletion codes.</li>
+        <li><strong>Google Gemini 2.5 Flash API:</strong> Transient analysis of watchlist photos/notes you actively scan with AI Scan.</li>
+        <li><strong>Google reCAPTCHA v2:</strong> Bot prevention during manual account sign-up (when configured).</li>
+        <li><strong>Google AdMob &amp; UMP Consent Platform:</strong> Ads on the free tier with EEA/UK/Switzerland GDPR consent management.</li>
+        <li><strong>Apple App Store / Sign in with Apple / Google Play / Google Sign-In:</strong> Authentication and subscription billing.</li>
+      </ul>
+      <p><strong>International transfers:</strong> Some providers operate servers outside the EEA/UK (e.g., United States). Transfers rely on EU adequacy decisions (such as the EU–US Data Privacy Framework) or European Commission Standard Contractual Clauses (SCCs).</p>
 
-    <h2>6. International transfers</h2>
-    <p>Firebase, Google, Apple, ad and metadata providers may process data outside the EEA/UK. If required, transfers rely on an adequacy decision or appropriate safeguards such as European Commission Standard Contractual Clauses, provider safeguards and supplementary measures. Processing locations and DPF/SCC claims should be verified against each provider's current documentation.</p>
+      <h2>6. How we protect your data</h2>
+      <ul>
+        <li>HTTPS/TLS encryption for every network request (cleartext HTTP is blocked in production).</li>
+        <li>Passwords hashed with salted <strong>PBKDF2-HMAC-SHA256</strong> (4,096 iterations) and constant-time comparison; plaintext passwords are never stored by TwoPaws.</li>
+        <li>Room watchlist text &amp; notes encrypted with per-room keys using <strong>SHA-256 CTR + HMAC-SHA256</strong> (<code>encV1</code>).</li>
+        <li>Active defense against XSS, SQL/path injection, spam bursts, brute-force logins, and Android/iOS binary tampering.</li>
+        <li>Android backups disabled (<code>allowBackup="false"</code>) to prevent unencrypted local backup extraction.</li>
+      </ul>
 
-    <h2>7. Retention</h2>
-    <ul>
-      <li><strong>Account/watchlist:</strong> while the account and app relationship is active; requested deletion should ordinarily be completed within 30 days, subject to verification and legal exceptions.</li>
-      <li><strong>Subscription/accounting records:</strong> retained as required by applicable Romanian/EU tax and accounting law, potentially multiple years.</li>
-      <li><strong>Security/crash logs:</strong> retained only for a reasonable, provider-defined period and then deleted/anonymized where feasible.</li>
-      <li><strong>Support:</strong> retained only as needed to resolve or document a request.</li>
-    </ul>
-    <p>Provider backups and legal archives may take additional time to expire and may retain limited copies.</p>
+      <h2>7. Data retention</h2>
+      <ul>
+        <li><strong>Account, rooms &amp; pet data:</strong> Kept while your account stays active. When you delete your account, active records are erased promptly (up to 30 days for backup expiration).</li>
+        <li><strong>AI scan images:</strong> Processed transiently and not stored on TwoPaws servers.</li>
+        <li><strong>Billing &amp; tax records:</strong> Retained only as required by Apple, Google, and applicable EU/Romanian accounting law.</li>
+        <li><strong>Diagnostics &amp; security logs:</strong> Kept only for operational stability and abuse prevention, then rotated/deleted.</li>
+      </ul>
 
-    <h2>8. Your GDPR rights</h2>
-    <p>Subject to applicable law and exceptions, EEA users may request access, rectification, erasure, restriction, objection, portability and withdrawal of consent. A response will ordinarily be provided within one month, subject to permitted extensions and verification.</p>
-    <p>To request access, export or deletion, email <a href="mailto:raresh554@gmail.com">raresh554@gmail.com</a>, subject "TwoPaws data request", including relevant account email or app identifier and the store region. App-store deletion procedures may also apply. If account creation is offered, Apple/Google policies require an easy in-app deletion route and, where applicable, an outside-app route; the final app/store version must implement or confirm this. Users may complain to a supervisory authority, including Romania's ANSPDCP: <a href="https://www.dataprotection.ro/">www.dataprotection.ro</a>.</p>
+      <h2>8. Your privacy rights (GDPR, UK GDPR, CCPA/CPRA, CalOPPA)</h2>
+      <p>Depending on where you live, you have the right to <strong>access, export, correct, restrict, object to, or permanently delete</strong> your personal data, and to withdraw consent (ads, notifications, diagnostics) at any time without affecting essential app access.</p>
+      <ul>
+        <li><strong>Delete inside TwoPaws (instant):</strong> Profile → Settings → About &amp; Account → <em>Delete Account</em> (verified via 6-digit email code).</li>
+        <li><strong>Turn off diagnostics:</strong> Profile → Settings → About &amp; Account → toggle off <em>Anonymous Diagnostics</em>.</li>
+        <li><strong>Withdraw ad consent:</strong> Profile → Settings → About &amp; Account → <em>Manage Ad Consent (GDPR)</em>, or reset ad tracking in iOS/Android Settings.</li>
+        <li><strong>Email requests:</strong> Send an email to <a href="mailto:raresh554@gmail.com">raresh554@gmail.com</a> with subject <em>"TwoPaws data request"</em>. We respond within 30 days.</li>
+      </ul>
 
-    <h2>9. Security and children</h2>
-    <p>Reasonable measures should include encryption in transit, appropriately protected credentials, restricted database access and secure configuration. No system is absolutely secure. TwoPaws is not intended to knowingly collect data from children below the applicable digital-consent age (generally 16 in many EU Member States, subject to local rules). If a child has provided data, contact us for review/deletion.</p>
+      <h2>9. Children's privacy</h2>
+      <p>TwoPaws is <strong>not intended for children under 16 in the EU/EEA (or under 13 in the US and other regions)</strong>. We do not knowingly collect personal information from minors below the applicable digital-consent age. Contact <a href="mailto:raresh554@gmail.com">raresh554@gmail.com</a> if you believe a child submitted data so we can remove it immediately.</p>
 
-    <h2>10. Other jurisdictions and changes</h2>
-    <p>Other jurisdictions may impose additional rules on privacy, minors, consumer protection, advertising, communications/ePrivacy and local data protection. App availability does not establish compliance in every country or with every local law. This policy may change; material updates should be notified in the app or by email where appropriate.</p>
-
-    <h2>Official references</h2>
-    <ul>
-      <li><a href="https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en">European Commission — EU data protection</a></li>
-      <li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">GDPR — EUR-Lex</a></li>
-      <li><a href="https://www.dataprotection.ro/">Romanian ANSPDCP</a></li>
-      <li><a href="https://support.google.com/admob/answer/10113207">Google AdMob EU consent guidance</a></li>
-    </ul>
-
-    <p><em>Implementation reminder: App Store and Google Play account-deletion requirements, Google UMP/CMP requirements and non-essential SDK consent should be verified and implemented as applicable. This text is not formal legal advice.</em></p>
+      <h2>10. Changes &amp; official references</h2>
+      <p>When TwoPaws adds new features that change data handling, this policy and the in-app summary are updated together with a new effective date.</p>
+      <ul>
+        <li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">EU General Data Protection Regulation (GDPR)</a></li>
+        <li><a href="https://www.dataprotection.ro/">Romanian Supervisory Authority (ANSPDCP)</a></li>
+        <li><a href="https://support.google.com/admob/answer/10113207">Google AdMob EU User Consent Policy</a></li>
+        <li><a href="https://ai.google.dev/gemini-api/terms">Google Gemini API Terms</a></li>
+      </ul>
+      <p class="footer-note">Copyright © 2026 Gheorghes Rares · TwoPaws. This document is written transparently for users and app-store review; formal jurisdiction-specific legal advice remains recommended before commercial expansion.</p>
     </div>
   </section>
 
-
+  <!-- ROMANIAN -->
   <section class="language" id="ro" lang="ro">
     <header class="policy-header">
-      <img class="header-logo" src="assets/twopaws-logo.png" alt="">
-      <p class="eyebrow">Informații legale</p>
+      <img class="header-logo" src="assets/twopaws-logo.png" alt="TwoPaws">
+      <p class="eyebrow">Legal și Confidențialitate · v0.2.0beta7</p>
       <h1>Politica de confidențialitate</h1>
-      <p><strong>Ultima actualizare:</strong> 28 decembrie 2026 · <strong>În vigoare:</strong> 28 decembrie 2026</p>
+      <p><strong>Ultima actualizare:</strong> 30 decembrie 2026 · <strong>În vigoare:</strong> 30 decembrie 2026 · Ghid clar și complet despre tot ce face și protejează TwoPaws.</p>
     </header>
-    <div class="policy-body">
 
-    <div class="notice">
-      <p><strong>Domeniu.</strong> Această politică acoperă aplicația TwoPaws pentru iOS și Android și nu acoperă un site public separat TwoPaws (nu a fost identificat niciunul). Nu a fost furnizată o adresă completă, doar localizarea operatorului de mai jos. Aceasta nu este consultanță juridică și nu poate garanta legalitatea sau conformitatea în orice jurisdicție. Regulile locale și fluxurile reale de date/SDK ale aplicației trebuie revizuite înainte de lansare într-o țară nouă.</p>
+    <div class="glance-grid">
+      <div class="glance-card"><strong>Nu vindem date</strong><span>Nu vindem și nu închiriem niciodată datele personale, listele sau fotografiile tale.</span></div>
+      <div class="glance-card"><strong>Camere criptate</strong><span>Listele comune, notițele și stările sunt criptate end-to-end înainte de sincronizare.</span></div>
+      <div class="glance-card"><strong>Ștergere simplă</strong><span>Îți poți șterge contul oricând direct din aplicație (cod email de 6 cifre) sau prin email.</span></div>
+      <div class="glance-card"><strong>Surse media legale</strong><span>Posterele și datele provin exclusiv din Apple iTunes, TVMaze, AniList și Wikipedia/Wikidata.</span></div>
     </div>
 
-    <h2>Rezumat rapid</h2>
-    <ul>
-      <li><strong>Cine:</strong> Gheorghes Rares, operator independent TwoPaws.</li>
-      <li><strong>Date:</strong> date de cont, liste de vizionare/istoric, statut abonament, date tehnice ale aplicației și date publicitare când sunt afișate reclame.</li>
-      <li><strong>Utilizări:</strong> funcționarea contului și listei, recomandări personalizate, abonamente și drepturi premium, prevenirea abuzului, depanare și reclame pentru utilizatorii gratuiti.</li>
-      <li><strong>Control:</strong> puteți solicita acces, export sau ștergere prin email. Profilarea recomandărilor și publicitatea personalizată pot fi restricționate sau pot fi utilizate drepturile de opoziție acolo unde aplicația/dispozitivul oferă controale; altfel trimiteți o cerere la adresa de mai jos.</li>
-    </ul>
+    <div class="policy-body">
+      <div class="notice">
+        <p><strong>Ce este TwoPaws.</strong> TwoPaws este o aplicație iOS și Android pentru liste comune de filme/seriale/anime și un companion pisică 3D pentru cupluri și grupuri mici de prieteni (până la 4 persoane). <strong>TwoPaws nu găzduiește și nu difuzează conținut piratat.</strong></p>
+      </div>
 
-    <h2>1. Operatorul și contactul</h2>
-    <p><strong>Operatorul datelor:</strong> Gheorghes Rares, dezvoltator/operator independent TwoPaws.<br>
-    <strong>Zonă poștală:</strong> Iași, România, 700440.<br>
-    <strong>Email:</strong> <a href="mailto:raresh554@gmail.com">raresh554@gmail.com</a>.<br>
-    Nu este identificat un Responsabil cu protecția datelor (DPO); dezvoltatorul trebuie să stabilească, prin analiză juridică bazată pe prelucrarea reală, dacă este necesară numirea unuia.</p>
+      <h2>1. Operatorul datelor</h2>
+      <p><strong>Operator:</strong> Gheorghes Rares, dezvoltator independent TwoPaws.<br>
+      <strong>Locație:</strong> Iași, România, 700440 (Uniunea Europeană).<br>
+      <strong>Contact:</strong> <a href="mailto:raresh554@gmail.com">raresh554@gmail.com</a><br>
+      <strong>Autoritate de supraveghere:</strong> ANSPDCP — <a href="https://www.dataprotection.ro/">www.dataprotection.ro</a>.</p>
 
-    <h2>2. Datele, scopurile și temeiurile juridice</h2>
-    <table>
-      <thead><tr><th>Categorie</th><th>Exemple</th><th>Scop</th><th>Posibil temei GDPR</th></tr></thead>
-      <tbody>
-        <tr><td>Cont/profil</td><td>Email, nume utilizator/afișat, identificator cont, autentificare și setări aplicație</td><td>Creare, securizare și sincronizare cont</td><td>Contract (art. 6 alin. (1) lit. b)</td></tr>
-        <tr><td>Listă/activitate</td><td>Filme, seriale sau anime, statut vizionare, evaluări, genuri, note și timp</td><td>Stocare liste, progres și recomandări</td><td>Contract și, pentru unele personalizări neesențiale, interes legitim (art. 6 alin. (1) lit. b, f)</td></tr>
-        <tr><td>Abonamente</td><td>Tip abonament, reînnoire, identificatori achiziție/tranzacție și drepturi</td><td>Funcții premium și evidențe cerute de lege</td><td>Contract și obligație legală (art. 6 alin. (1) lit. b, c)</td></tr>
-        <tr><td>Publicitate</td><td>Identificator publicitar, IP, dispozitiv/aplicație și interacțiuni</td><td>Reclame în versiunea gratuită</td><td>Consimțământ pentru reclame personalizate (art. 6 alin. (1) lit. a); interesul legitim doar pentru procesări contextuale/nepersonale permise</td></tr>
-        <tr><td>Tehnic/securitate</td><td>IP, model dispozitiv, OS/versiune aplicație și diagnoză/crash-uri</td><td>Fiabilitate, prevenirea fraudei și depanare</td><td>Interes legitim (art. 6 alin. (1) lit. f)</td></tr>
-        <tr><td>Suport</td><td>Email, mesaje și capturi trimise voluntar</td><td>Răspuns la cereri și depanare</td><td>Contract sau interes legitim (art. 6 alin. (1) lit. b, f)</td></tr>
-      </tbody>
-    </table>
-    <p>Produsele Firebase cunoscute ca utilizate sunt Firebase Authentication, Cloud Firestore și Cloud Storage. Analytics, Crashlytics și Cloud Functions nu sunt confirmate. Furnizorii și SDK-urile trebuie corelate cu versiunile finale ale aplicației.</p>
+      <h2>2. Ce date colectăm, scop și temei legal</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Categorie</th><th>Ce include</th><th>De ce le folosim</th><th>Temei GDPR</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Cont și Autentificare</strong></td><td>Email, nume, <code>@tag</code>, hash parolă PBKDF2-HMAC-SHA256, tokenuri Apple / Google Sign-In, coduri OTP de 6 cifre.</td><td>Crearea/securizarea contului, recuperare și confirmarea ștergerii. Parolele salvate rămân exclusiv în Keychain / Google Password Manager.</td><td>Contract Art. 6(1)(b); Securitate Art. 6(1)(f)</td></tr>
+            <tr><td><strong>Liste și Stări</strong></td><td>Titluri salvate, status, note/amintiri, emoții (moods), Tonight pins, numărătoare inversă Watch-Party, coduri cameră.</td><td>Sincronizare în până la 4 membri și recomandări personalizate (datele camerei sunt criptate SHA-256 CTR + HMAC-SHA256).</td><td>Contract Art. 6(1)(b)</td></tr>
+            <tr><td><strong>Pisica 3D și Widgeturi</strong></td><td>Nume pisică, statistici îngrijire, XP/nivel (1–200), recompense, aranjament cameră, date widget ecran de pornire.</td><td>Salvarea progresului și afișarea widgeturilor locale (WidgetKit / Android Glance).</td><td>Contract Art. 6(1)(b)</td></tr>
+            <tr><td><strong>Import AI foto (Opțional)</strong></td><td>Fotografia selectată de tine, text OCR citit pe dispozitiv și un JPEG comprimat (max 1024px) trimis doar când scanezi.</td><td>Eliminarea textului inutil și potrivirea titlurilor reale prin <strong>Google Gemini 2.5 Flash API</strong>. Fotografiile nu sunt stocate pe serverele TwoPaws.</td><td>Contract Art. 6(1)(b); Consimțământ Art. 6(1)(a)</td></tr>
+            <tr><td><strong>Abonamente și Promoții</strong></td><td>Tip plan (Free, Plus+, Lifetime), stare expirare și coduri promo folosite.</td><td>Activarea beneficiilor (pentru până la 4 membri) și eliminarea reclamelor. Plățile sunt procesate exclusiv de Apple / Google.</td><td>Contract Art. 6(1)(b); Legal Art. 6(1)(c)</td></tr>
+            <tr><td><strong>Publicitate (doar Free)</strong></td><td>ID publicitar (cu acord), zonă aproximativă, informații tehnice de afișare.</td><td>Afișarea reclamelor Google AdMob (dezactivate complet pentru Plus+/Lifetime).</td><td>Consimțământ Art. 6(1)(a) (UMP CMP)</td></tr>
+            <tr><td><strong>Securitate &amp; Diagnostic (opțional)</strong></td><td>reCAPTCHA v2, protecție anti-spam/injectare și (dacă e activ) ID anonim pentru erori/FPS/latență.</td><td>Prevenirea atacurilor și îmbunătățirea performanței. Poate fi dezactivat oricând din <em>Despre și Cont</em>.</td><td>Interes legitim Art. 6(1)(f)</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-    <h2>3. Profilarea recomandărilor</h2>
-    <p>TwoPaws poate analiza titlurile adăugate, vizionate și evaluate pentru a sugera alte titluri. Aceasta este personalizare/profilare de conținut, nu luare automată de decizii cu efecte juridice sau semnificative similare în sensul articolului 22 GDPR. Puteți formula o opoziție sau solicita dezactivarea profilării prin email la <a href="mailto:raresh554@gmail.com">raresh554@gmail.com</a>. Aplicația trebuie să ofere o setare în aplicație acolo unde este posibil; până atunci, emailul este metoda disponibilă. Dezactivarea poate reduce calitatea recomandărilor.</p>
+      <h2>3. Permisiuni pe dispozitiv</h2>
+      <ul>
+        <li><strong>Cameră &amp; Galerie:</strong> Doar când scanezi un cod QR sau imporți o listă dintr-o poză.</li>
+        <li><strong>Bluetooth LE (PawBump):</strong> Detectează un telefon apropiat cu QR TwoPaws (<code>neverForLocation</code> — fără urmărire GPS).</li>
+        <li><strong>Face ID / Biometrie:</strong> Blocare opțională locală a aplicației.</li>
+        <li><strong>Notificări:</strong> Mementouri opționale pentru pisică, questuri și Watch-Party.</li>
+      </ul>
 
-    <h2>4. Publicitate și tehnologii de urmărire</h2>
-    <p>TwoPaws poate utiliza Google AdMob. În SEE, UK și Elveția, trebuie utilizată o platformă CMP aprobată și cerințele Google aplicabile, înainte ca reclamele personalizate sau SDK-urile neesențiale să se încarce. Dezvoltatorul trebuie să implementeze și să verifice fluxul de consimțământ; această politică nu afirmă că este deja implementat corect. Utilizatorii pot respinge/retrage consimțământul și pot utiliza controalele de urmărire ale dispozitivului. Respingerea reclamelor personalizate nu elimină reclamele contextuale. Controalele Apple și Google sunt separate.</p>
+      <h2>4. Surse media oficiale și legale</h2>
+      <div class="safe-box notice">
+        <p><strong>Fără piraterie și fără scraping.</strong> TwoPaws obține posterele și metadatele exclusiv din API-uri publice legitime: <strong>Apple iTunes Search API</strong> (filme), <strong>TVMaze</strong> (CC BY-SA 4.0, seriale), <strong>AniList</strong> (anime, <code>isAdult: false</code>), <strong>Wikipedia / Wikidata</strong> (portrete actori) și <strong>YouTube oEmbed</strong> (verificare trailere). Linkurile externe IMDb / Rotten Tomatoes se deschid doar în browser la apăsarea ta.</p>
+      </div>
 
-    <h2>5. Partajarea datelor</h2>
-    <p>TwoPaws nu vinde date personale în sensul obișnuit al termenului. Datele pot fi partajate cu Google/Firebase pentru Authentication, Firestore și Storage; Google AdMob pentru publicitate; Apple App Store/Google Play pentru achiziții și statutul abonamentelor/drepturilor; furnizorii de metadata pentru titluri utilizați de aplicație; consilieri profesioniști; și autorități când legea cere sau permite. Pot fi utilizați mai mulți furnizori de metadata; exactul (de exemplu dacă sunt folosite TMDB sau AniList) trebuie confirmat în funcție de integrările aplicației.</p>
-    <p>Furnizorii cloud, publicitari și ai magazinelor pot avea rol de operatori independenți sau persoane împuternicite, în funcție de serviciu și rol. Clauzele de prelucrare trebuie utilizate când sunt cerute. RevenueCat sau Stripe nu sunt identificate în prezent și nu sunt prezentate drept furnizori decât dacă sunt activate.</p>
-
-    <h2>6. Transferuri internaționale</h2>
-    <p>Firebase, Google, Apple, reclamele și furnizorii de metadata pot procesa date în afara SEE/UK. Dacă este necesar, transferurile se bazează pe o decizie de adecvare sau garanții adecvate precum clauzele contractuale standard ale Comisiei Europene, garanții ale furnizorilor și măsuri suplimentare. Locațiile de procesare și afirmațiile DPF/SCC trebuie verificate în documentația actuală a fiecărui furnizor.</p>
-
-    <h2>7. Păstrarea datelor</h2>
-    <ul>
-      <li><strong>Cont/listă:</strong> cât timp contul și relația cu aplicația sunt active; ștergerea solicitată ar trebui finalizată în mod obișnuit în 30 de zile, sub rezerva verificării și excepțiilor legale.</li>
-      <li><strong>Abonamente/evidențe contabile:</strong> conform obligațiilor fiscale și contabile române/UE, eventual mai mulți ani.</li>
-      <li><strong>Jurnale securitate/crash:</strong> numai pentru o perioadă rezonabilă definită de furnizor, apoi ștergere/anonimizare când este posibil.</li>
-      <li><strong>Suport:</strong> cât este necesar pentru rezolvarea sau documentarea cererii.</li>
-    </ul>
-    <p>Copiile de siguranță ale furnizorilor și arhivele legale se pot expira mai târziu și pot păstra copii limitate.</p>
-
-    <h2>8. Drepturile GDPR</h2>
-    <p>Sub rezerva legii și excepțiilor, utilizatorii din SEE pot solicita acces, rectificare, ștergere, restricționare, opoziție, portabilitate și retragerea consimțământului. Răspunsul se oferă, în mod obișnuit, în o lună, sub rezerva prelungirilor permise și verificării identității.</p>
-    <p>Pentru acces, export sau ștergere, scrieți la <a href="mailto:raresh554@gmail.com">raresh554@gmail.com</a>, subiect „TwoPaws data request”, indicând emailul contului relevant, identificatorul aplicației și regiunea magazinului. Se pot aplica procedurile magazinului. Dacă este oferit cont, politicile Apple/Google cer o rută simplă de ștergere în aplicație și, unde se aplică, o rută în afara aplicației; versiunea finală trebuie să implementeze/confirmă acest lucru. Puteți depune plângere la o autoritate, inclusiv ANSPDCP România: <a href="https://www.dataprotection.ro/">www.dataprotection.ro</a>.</p>
-
-    <h2>9. Securitate și copii</h2>
-    <p>Măsurile rezonabile trebuie să includă criptare în tranzit, credențiale protejate, acces restricționat la baza de date și configurare securizată. Niciun sistem nu este absolut sigur. TwoPaws nu urmărește colectarea cunoscută de date de la copii sub vârsta aplicabilă de consimțământ digital (în multe state UE este în mod obișnuit 16 ani, sub rezerva regulilor locale). Dacă un copil a furnizat date, contactați-ne pentru verificare/ștergere.</p>
-
-    <h2>10. Alte jurisdicții și modificări</h2>
-    <p>Alte jurisdicții pot impune reguli suplimentare privind confidențialitatea, minorii, protecția consumatorilor, publicitate, comunicații/ePrivacy și protecția datelor la nivel local. Disponibilitatea aplicației nu stabilește conformitatea în toate țările sau cu toate legile locale. Politica se poate modifica; actualizările importante trebuie notificate în aplicație sau prin email, unde este potrivit.</p>
-
-    <h2>Referințe oficiale</h2>
-    <ul>
-      <li><a href="https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en">Comisia Europeană — protecția datelor în UE</a></li>
-      <li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj">GDPR — EUR-Lex</a></li>
-      <li><a href="https://www.dataprotection.ro/">ANSPDCP România</a></li>
-      <li><a href="https://support.google.com/admob/answer/10113207">Google AdMob — orientări privind consimțământul în UE</a></li>
-    </ul>
-
-    <p><em>Notă de implementare: cerințele Apple/Google privind ștergerea contului, Google UMP/CMP și consimțământul pentru SDK-uri neesențiale trebuie verificate și implementate după caz. Acest text nu este consultanță juridică formală.</em></p>
+      <h2>5. Drepturile tale GDPR și ștergerea contului</h2>
+      <p>Ai dreptul de acces, export, rectificare, restricționare, opoziție, retragerea consimțământului și ștergerea definitivă a datelor.</p>
+      <ul>
+        <li><strong>Direct din aplicație:</strong> Profil → Setări → Despre și Cont → <em>Delete Account</em> (verificat prin cod email de 6 cifre).</li>
+        <li><strong>Prin email:</strong> <a href="mailto:raresh554@gmail.com">raresh554@gmail.com</a> (subiect: „TwoPaws data request”). Răspuns în maximum 30 de zile.</li>
+        <li><strong>Minori:</strong> Aplicația nu este destinată copiilor sub 16 ani (UE) / 13 ani (SUA).</li>
+      </ul>
+      <p class="footer-note">Copyright © 2026 Gheorghes Rares · TwoPaws.</p>
     </div>
   </section>
   </main>
+
   <script>
-    const sections = document.querySelectorAll("section.language");
-    const buttons = document.querySelectorAll(".language-switch button");
-
-    document.querySelectorAll("table").forEach(table => {
-      if (!table.parentElement.classList.contains("table-wrap")) {
-        const wrapper = document.createElement("div");
-        wrapper.className = "table-wrap";
-        table.before(wrapper);
-        wrapper.appendChild(table);
+    (function () {
+      const buttons = document.querySelectorAll('.language-switch button');
+      const sections = document.querySelectorAll('section.language');
+      function setLang(lang) {
+        const chosen = lang === 'ro' ? 'ro' : 'en';
+        sections.forEach(s => s.classList.toggle('active', s.id === chosen));
+        buttons.forEach(b => b.classList.toggle('active', b.dataset.lang === chosen));
+        try { localStorage.setItem('twopaws_privacy_lang', chosen); } catch (_) {}
       }
-    });
-
-    function selectLanguage(lang) {
-      sections.forEach(section => section.classList.toggle("active", section.id === lang));
-      buttons.forEach(button => {
-        const active = button.dataset.lang === lang;
-        button.classList.toggle("active", active);
-        button.setAttribute("aria-pressed", active ? "true" : "false");
-      });
-      document.documentElement.lang = lang;
-      history.replaceState(null, "", lang === "ro" ? "#ro" : "#en");
-    }
-
-    buttons.forEach(button => button.addEventListener("click", () => selectLanguage(button.dataset.lang)));
-    selectLanguage(location.hash === "#ro" ? "ro" : "en");
+      buttons.forEach(btn => btn.addEventListener('click', () => setLang(btn.dataset.lang)));
+      const params = new URLSearchParams(window.location.search);
+      const qLang = params.get('lang');
+      let saved = 'en';
+      try { saved = localStorage.getItem('twopaws_privacy_lang') || 'en'; } catch (_) {}
+      setLang(qLang || (navigator.language && navigator.language.startsWith('ro') ? 'ro' : saved));
+    })();
   </script>
 </body>
 </html>
